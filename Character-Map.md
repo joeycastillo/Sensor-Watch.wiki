@@ -1,6 +1,8 @@
 The Segmented Characters
 ------------------------
 
+![Casio F-91W display with all segments on](https://i.imgur.com/dD5q8JP.png)
+
 The F-91W has ten character positions, addressed by the Sensor Watch library from top left to bottom right: 
 
 * Positions 0 and 1: the Day of Week indicator on a stock F-91W.
@@ -114,6 +116,6 @@ This table covers each character in the Sensor Watch character set, and which po
 | y             | ✅     | ❌     | ❌     | ✅     | ❌     | ✅     | ❌     | ✅     | ✅     | ✅     |                                                                           |
 | z             | ✅     | ❌     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |                                                                           |
 | {             | ✅     | ✅     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | Looks like the letter C, as well as ( and \[                              |
-| |             | ✅     | ✅     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |                                                                           |
+| \|             | ✅     | ✅     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |                                                                           |
 | }             | ✅     | ✅     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | Looks like ) and \]                                                       |
 | ~             | ✅     | ✅     | ❌     | ✅     | ❌     | ✅     | ❌     | ✅     | ✅     | ✅     | Top segment only                                                          |
