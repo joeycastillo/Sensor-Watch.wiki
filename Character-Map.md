@@ -15,8 +15,8 @@ Each character has up to 8 segments. The first seven are addressed as segments A
 
 Due to the creative way the Casio F-91W lays out its segments, not every position can display every character. In particular:
 
-* Position 0 has an extra vertical bar, which means it can display many extra characters like M, W, T and the plus sign.
-* Position 1 has ties together the left and right sides of the digit (segments B-C and E-F). This means you cannot display letters like P that require one side segment on and another off.
+* Position 0 has an extra vertical bar, which means it can display several extra characters like M, W, T and the plus sign.
+* Position 1 ties together the left and right sides of the digit (segments B-C and E-F). This means you cannot display letters like P that require one side segment on and another off.
 * Position 2 is missing segment F, and segments A, D and G are tied together. This makes it only useful for displaying the numbers 1, 2 and 3, plus a few others.
 * Positions 4 and 6 have segments A and D tied together, which limits the letters it can display, and means it needs a "lowercase" 7 to be able to display the digits 0 to 9.
 
@@ -26,8 +26,8 @@ This table covers each character in the Sensor Watch character set, and which po
 | ------------- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ------------------------------------------------------------------------- |
 | [space]       | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | Clears any segments in the given position                                 |
 | !             | –     | –     | –     | –     | –     | –     | –     | –     | –     | –     | Unused; currently blank                                                   |
-| "             | ✅     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |                                                                           |
-| #             | ✅     | ❌     | ✅     | ✅     | ❌     | ✅     | ❌     | ✅     | ✅     | ✅     | This is actually the degree º or numero ° symbol                          |
+| "             | ✅     | ❌     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |                                                                           |
+| #             | ✅     | ❌     | ❌     | ✅     | ❌     | ✅     | ❌     | ✅     | ✅     | ✅     | This is actually the degree º or numero ° symbol                          |
 | $             | –     | –     | –     | –     | –     | –     | –     | –     | –     | –     | Unused; currently blank                                                   |
 | %             | –     | –     | –     | –     | –     | –     | –     | –     | –     | –     | Unused; currently blank                                                   |
 | &             | ✅     | ❌     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | This is a “lowercase” 7 for use in positions 4 and 6                      |
@@ -74,7 +74,7 @@ This table covers each character in the Sensor Watch character set, and which po
 | O             | ✅     | ✅     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |                                                                           |
 | P             | ✅     | ❌     | ❌     | ✅     | ❌     | ✅     | ❌     | ✅     | ✅     | ✅     |                                                                           |
 | Q             | ✅     | ❌     | ❌     | ✅     | ❌     | ✅     | ❌     | ✅     | ✅     | ✅     |                                                                           |
-| R             | ✅     | ❌     | ❌     | ❌     | ❌     | ❌     | ❌     | ❌     | ❌     | ❌     |                                                                           |
+| R             | ❌     | ✅     | ❌     | ❌     | ❌     | ❌     | ❌     | ❌     | ❌     | ❌     |                                                                           |
 | S             | ✅     | ❌     | ❌     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     | ✅     |                                                                           |
 | T             | ✅     | ⚠️    | ❌     | ❌     | ❌     | ❌     | ❌     | ❌     | ❌     | ❌     | For use in position 1, manually set segment (1, 12)                       |
 | U             | ✅     | ✅     | ❌     | ✅     | ❌     | ✅     | ❌     | ✅     | ✅     | ✅     | U and V are identical                                                     |
